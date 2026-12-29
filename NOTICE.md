@@ -8,8 +8,6 @@ files, including:
 
 - Nuked OPN2: Copyright (C) 2017 Alexey Khokholov (Nuke.YKT)
 - emu2413: Copyright (C) 2001-2019 Mitsutaka Okazaki
-- Gens YM2612: Copyright (C) 2002 Stephane Dallongeville; Copyright (C) 2004-2006 Shay Green
-- MAME YM2612: Copyright Jarek Burczynski; Copyright Tatsuyuki Satoh, MultiArcadeMachineEmulator development
 
 This library is free software; you can redistribute it and/or modify it under
 the terms of the GNU Lesser General Public License as published by the Free
@@ -21,7 +19,6 @@ ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
 FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License in
 `license.txt` (and the GPL-2.0 base text in `license.gpl2.txt`) for more details.
 
-The MAME YM2612 and Gens YM2612 backends are present in the upstream source tree
-but are not enabled by Materiii's build (`VGM_YM2612_NUKED` is used). Upstream
-documents that enabling the MAME backend changes the library license to
-GPL-2.0-or-later; the MAME-derived files retain their own copyright notices.
+The MAME YM2612 and Gens YM2612 backends are not included in this fork; Materiii
+uses Nuked OPN2 (`VGM_YM2612_NUKED`). Upstream libgme documents that enabling
+the MAME backend changes the library license to GPL-2.0-or-later.
