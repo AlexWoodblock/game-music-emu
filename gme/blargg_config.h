@@ -4,6 +4,8 @@
 #define BLARGG_CONFIG_H
 
 // Uncomment to use zlib for transparent decompression of gzipped files
+// Modified by Materiii (Aleksandr Leontev) on 2026-12-24: enabled HAVE_ZLIB_H
+// for compressed VGM support.
 #define HAVE_ZLIB_H
 
 // Uncomment and edit list to support only the listed game music types,
