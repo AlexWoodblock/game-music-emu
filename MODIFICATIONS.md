@@ -1,7 +1,7 @@
 # Local modifications
 
 - Upstream: libgme (game-music-emu) 0.6.5
-- Materiii source commit: `0362ce20fc3c83c0d67406c2ea30ca938eef415a`
+- Materiii source commit: `47d70816abc8e84c138c57e01b2a50ad0e7db13d`
 - `gme/blargg_config.h`: enabled `HAVE_ZLIB_H` for compressed VGM support
   (file header records the modification and date, 2026-12-24).
 - Removed unused alternate `gme/Ym2612_MAME.cpp/.h` and
